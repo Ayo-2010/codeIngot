@@ -6,6 +6,17 @@ Learn HTML, CSS and JavaScript by writing real code — every lesson ends in a r
 
 **Live:** https://codeingot.vercel.app
 
+## Screenshots
+
+### Homepage
+![Homepage](./assets/screenshots/homepage.png)
+
+### Coding workspace
+![Coding workspace](./assets/screenshots/workspace.png)
+
+### Mobile view
+![Mobile view](./assets/screenshots/mobile.png)
+
 ## The problem
 
 Most beginner programming courses show a video, print a snippet, and ask you to copy it. The learner can follow along and still freeze when faced with a blank file, because nothing in the course ever asks them to produce code that is checked.
